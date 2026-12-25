@@ -1,64 +1,20 @@
 <img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/fbdd796c-f076-4511-a321-fcba95561a6d" />
 
+# Oi, eu sou o Gabriel 👋
 
-# 👋 Olá, eu sou Gabriel Morais
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou no início da minha jornada na área de tecnologia.
 
-## 🚀 Sobre Mim
+Uso este espaço no GitHub como um caderno de estudos e portfólio para registrar o que venho construindo na prática — desde automações até projetos da faculdade e experimentos para entender melhor como as coisas funcionam por baixo dos panos.
 
-💻 Desenvolvedor em formação
+### 🛠️ O que estou explorando no momento
+- **Automações e integrações:** n8n, REST APIs, Webhooks e JSON
+- **Fundamentos de TI:** redes, sistemas operacionais, infraestrutura e lógica de programação
+- **Ferramentas:** Google Sheets API, VS Code e Git/GitHub
 
-🤖 Estudando Inteligência Artificial
-
-🐍 Aprendendo Python
-
-☕ Aprendendo Java
-
-📚 Sempre buscando novos conhecimentos
-
----
-
-## 📖 Atualmente Estudando
-
-- Python
-- Java
-- Inteligência Artificial
-- Machine Learning
-- Git e GitHub
-
-## 📂 Projetos em Destaque
-
-🚀 Sistema de Automação em Python
-
-🤖 Agent IA
-
-☕ API REST em Java
-
-📊 Dashboard de Dados
+### 🚀 Projetos em destaque
+- **[Monitoramento de Cotação do Dólar (n8n)](https://github.com/gabrielmoraispereira2007-cmyk/automacao-cotacao-dolar-n8n)**  
+  Fluxo que consulta a cotação do dólar (USD-BRL) via AwesomeAPI, aplica uma regra de decisão e escolhe automaticamente entre registrar os dados no Google Sheets ou enviar um alerta por e-mail.
 
 ---
 
-## 🚀 Tecnologias
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 🎯 Objetivos 2026
-
-- Aprender Java avançado
-- Criar projetos com IA
-- Desenvolver APIs
-- Aprender DevOps
-- Conseguir minha primeira oportunidade na área
-
----
-
-## 🌎 Conecte-se Comigo
-
-gabrielmoraispereira07@gmail.com 
+💬 *Sempre aberto a dicas, feedbacks e trocas de ideia sobre tecnologia e estudos!*
