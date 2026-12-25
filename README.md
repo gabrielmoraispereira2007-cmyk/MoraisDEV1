@@ -15,6 +15,8 @@ Uso este espaço no GitHub como um caderno de estudos e portfólio para registra
 - **[Monitoramento de Cotação do Dólar (n8n)](https://github.com/gabrielmoraispereira2007-cmyk/automacao-cotacao-dolar-n8n)**  
   Fluxo que consulta a cotação do dólar (USD-BRL) via AwesomeAPI, aplica uma regra de decisão e escolhe automaticamente entre registrar os dados no Google Sheets ou enviar um alerta por e-mail.
 
+- **[Triagem de Processo Seletivo (n8n)](https://github.com/gabrielmoraispereira2007-cmyk/automacao-processo-seletivo-n8n)**  
+  Fluxo agendado que lê candidatos no Google Sheets, filtra por experiência e escolaridade, envia e-mail individual aos aprovados (com pausa de segurança) e gera um relatório dos reprovados para o recrutador.
 ---
 
 💬 *Sempre aberto a dicas, feedbacks e trocas de ideia sobre tecnologia e estudos!*
