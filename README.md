@@ -1,4 +1,5 @@
 
+![Banner Gabriel Morais](banner.svg)
 
 # Oi, eu sou o Gabriel 👋
 
@@ -8,6 +9,7 @@ Uso este espaço no GitHub como um caderno de estudos e portfólio para registra
 
 ### 🛠️ O que estou explorando no momento
 - **Automações e integrações:** n8n, REST APIs, Webhooks e JSON
+- **Programação e IA:** Python, Java e Inteligência Artificial
 - **Fundamentos de TI:** redes, sistemas operacionais, infraestrutura e lógica de programação
 - **Ferramentas:** Google Sheets API, VS Code e Git/GitHub
 
@@ -17,6 +19,7 @@ Uso este espaço no GitHub como um caderno de estudos e portfólio para registra
 
 - **[Triagem de Processo Seletivo (n8n)](https://github.com/gabrielmoraispereira2007-cmyk/automacao-processo-seletivo-n8n)**  
   Fluxo agendado que lê candidatos no Google Sheets, filtra por experiência e escolaridade, envia e-mail individual aos aprovados (com pausa de segurança) e gera um relatório dos reprovados para o recrutador.
+
 ---
 
 💬 *Sempre aberto a dicas, feedbacks e trocas de ideia sobre tecnologia e estudos!*
