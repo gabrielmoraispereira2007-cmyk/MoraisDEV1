@@ -19,26 +19,6 @@ Uso este espaço no GitHub como caderno de estudos e portfólio para registrar p
 - **[Triagem de Processo Seletivo (n8n)](https://github.com/gabrielmoraispereira2007-cmyk/automacao-processo-seletivo-n8n)**  
   Fluxo agendado que lê candidatos no Google Sheets, filtra por experiência e escolaridade, envia e-mail individual aos aprovados (com pausa de segurança) e gera um relatório dos reprovados para o recrutador.
 
-### 📚 Trilhas e Certificados (DIO)
-
-#### ⚡ Automação com n8n — *Em andamento (5h concluídas)*
-| Módulo | Carga Horária | Data | Código |
-| :--- | :---: | :---: | :---: |
-| Primeiros Passos com N8N: Conceitos e Instalação | 1h | 05/12/2026 | `STGXEI11` |
-| Navegação e Interface do N8N | 1h | 23/12/2026 | `K8MKVCZY` |
-| Criação de Workflows Simples no N8N | 1h | 23/12/2026 | `SQMV9DPV` |
-| Utilizando Nós Padrão do N8N | 1h | 25/12/2026 | `STZJPOGJ` |
-| Integração com Serviços Populares no N8N | 1h | 28/12/2026 | `7RUFWAWL` |
-
-#### 🐍 Python até POO — *Em andamento (9h concluídas)*
-| Módulo | Carga Horária | Data | Código |
-| :--- | :---: | :---: | :---: |
-| Ambiente de Desenvolvimento e Primeiros Passos com Python | 1h | 04/12/2026 | `Q8G8JLDB` |
-| Conhecendo a Linguagem de Programação Python | 2h | 04/12/2026 | `ETZSHQQZ` |
-| Tipos de Operadores com Python | 2h | 05/12/2026 | `AQ32VKXH` |
-| Estruturas Condicionais e de Repetição em Python | 2h | 05/12/2026 | `IJPPYDLG` |
-| Manipulando Strings com Python | 2h | 11/12/2026 | `UPA66UOW` |
-
 ---
 
 📫 **Vamos nos conectar:** [LinkedIn](https://www.linkedin.com/in/gabriel-morais-pereira/)
